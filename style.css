@@ -1,0 +1,12 @@
+body{
+    background:#f4f4f4;
+}
+
+.card{
+    border-radius:10px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
